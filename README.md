@@ -97,6 +97,7 @@ Lead generation spans prospecting, outreach, content, paid acquisition, and conv
 - [Dreamdata](https://dreamdata.io/) - B2B revenue attribution across the full customer journey.
 - [Google Analytics](https://analytics.google.com/) - Free web analytics, still a baseline for most funnels.
 - [Hotjar](https://www.hotjar.com/) - Heatmaps and session recordings for conversion diagnosis.
+- [Pay-Per-Lead Calculators](https://github.com/peter-zkl/pay-per-lead-calculators) - Free open-source calculators for pay-per-lead economics, invalid-lead credits, and UTM links.
 
 ## SEO & Content-Led Growth
 
