@@ -69,6 +69,7 @@ Lead generation spans prospecting, outreach, content, paid acquisition, and conv
 - [Intercom](https://www.intercom.com/) - Customer messaging platform with lead-qualifying bots.
 - [Tidio](https://www.tidio.com/) - Live chat and chatbot builder for small-to-mid-size sites.
 - [Landbot](https://landbot.io/) - No-code conversational chatbot builder for lead qualification.
+- [Momentum AI](https://agents.needmomentum.com/ai-managed-agents/) - Managed AI agents for inbound phone handling, inbox triage against do-not-contact rules, and meeting follow-through with human sign-off.
 
 ## CRM & Pipeline Management
 
