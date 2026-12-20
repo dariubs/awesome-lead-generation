@@ -37,6 +37,7 @@ Lead generation spans prospecting, outreach, content, paid acquisition, and conv
 - [Lusha](https://www.lusha.com/) - Contact and company data with a browser extension for prospecting.
 - [Cognism](https://www.cognism.com/) - Compliant B2B contact data with strong EMEA phone coverage.
 - [RocketReach](https://rocketreach.co/) - Contact lookup by name, company, or LinkedIn profile.
+- [County X-Dates](https://countyxdates.com/) - Lists of U.S. businesses with the day each commercial insurance policy ends and the current insurer, for insurance agents (paid).
 
 ## Email Outreach & Sequencing
 
