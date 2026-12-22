@@ -47,6 +47,7 @@ Lead generation spans prospecting, outreach, content, paid acquisition, and conv
 - [Salesloft](https://salesloft.com/) - Sales engagement and cadence management.
 - [Mailshake](https://mailshake.com/) - Simple cold email and follow-up automation.
 - [Woodpecker](https://woodpecker.co/) - Cold email tool geared toward agencies and B2B teams.
+- [Autotouch AI](https://www.autotouch.ai/) - AI-first sales engagement platform uniting Research Tables, 5-provider verified email/mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel dialer), 2-way Attio/HubSpot sync, and Connected Apps MCP.
 
 ## LinkedIn & Social Selling
 
