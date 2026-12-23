@@ -111,6 +111,7 @@ Lead generation spans prospecting, outreach, content, paid acquisition, and conv
 - [LinkedIn Ads](https://business.linkedin.com/marketing-solutions/ads) - B2B-targeted advertising by job title, company, and industry.
 - [Meta Ads Manager](https://www.facebook.com/business/ads) - Facebook/Instagram advertising, strong for B2C and top-of-funnel B2B.
 - [Capterra / G2 Ads](https://www.g2.com/) - Intent-based advertising on software review/comparison platforms.
+- [Sprites](https://www.sprites.ai/) - AI ads agent that makes your image and video ads and runs them on Meta, Google, LinkedIn, TikTok and Reddit.
 
 ## Frameworks & Playbooks
 
