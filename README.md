@@ -28,6 +28,7 @@ Lead generation spans prospecting, outreach, content, paid acquisition, and conv
 - [License](#license)
 
 ## Prospecting & Data Enrichment
+- [Website Email & Contact Extractor + Tech Stack Detector](https://apify.com/0xnut6/apify-website-tech-contact-extractor) - Apify Actor that collects publicly listed emails and contact details from websites and detects their tech stack (paid).
 
 - [Apollo.io](https://www.apollo.io/) - Prospecting database with built-in outreach sequencing.
 - [Clay](https://www.clay.com/) - Combines dozens of data sources with AI enrichment and waterfalls in a spreadsheet-like interface.
