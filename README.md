@@ -54,6 +54,7 @@ Lead generation spans prospecting, outreach, content, paid acquisition, and conv
 - [Expandi](https://expandi.io/) - Cloud-based LinkedIn automation with safety-focused sending limits.
 - [Dux-Soup](https://dux-soup.com/) - Browser-based LinkedIn prospecting and automation tool.
 - [Sales Navigator](https://business.linkedin.com/sales-solutions/sales-navigator) - LinkedIn's native prospecting and lead-list tool.
+- [LinkedCamp](https://www.linkedcamp.com/) - LinkedIn and email outreach software for B2B lead generation agencies (paid).
 
 ## Landing Pages, Forms & Lead Capture
 
