@@ -78,6 +78,8 @@ Lead generation spans prospecting, outreach, content, paid acquisition, and conv
 - [Close](https://close.com/) - CRM with built-in calling and email, aimed at SMB sales teams.
 - [Attio](https://attio.com/) - Flexible, data-model-driven CRM popular with startups.
 
+- [WareRushAI](https://warerushai.com) - European e-commerce ERP & customer operations hub featuring serial-number warranty/service/RMA lifecycle, automated storno invoicing, and a customizable zero-clutter auto-save UI.
+
 ## Account-Based Marketing (ABM)
 
 - [Demandbase](https://www.demandbase.com/) - ABM platform for account identification, targeting, and orchestration.
