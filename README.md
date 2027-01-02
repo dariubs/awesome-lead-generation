@@ -97,6 +97,7 @@ Lead generation spans prospecting, outreach, content, paid acquisition, and conv
 - [Dreamdata](https://dreamdata.io/) - B2B revenue attribution across the full customer journey.
 - [Google Analytics](https://analytics.google.com/) - Free web analytics, still a baseline for most funnels.
 - [Hotjar](https://www.hotjar.com/) - Heatmaps and session recordings for conversion diagnosis.
+- [SteamPageAudit](https://steampageaudit.com/tools/steam-wishlist-deletions) - Free calculator for Steam wishlist deletions versus adds, for indie game launches.
 
 ## SEO & Content-Led Growth
 
